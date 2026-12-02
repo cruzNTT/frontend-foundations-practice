@@ -8,7 +8,90 @@
   <body>
     <main>
       <h1>Crear cuenta</h1>
-      <!-- Construye aquí el formulario. -->
+      <form class="registration-form" action="#success" method="get">
+          <div class="field">
+            <label for="fullName">Nombre completo <span aria-hidden="true" class="mandatory">*</span></label>
+            <input
+              id="fullName"
+              name="fullName"
+              placeholder="Ej. María Gómez"
+              minlength="8"
+              autocomplete="name"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div class="field">
+            <label for="email">Email <span aria-hidden="true" class="mandatory">*</span></label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="nombre@empresa.com"
+              required
+              aria-describedby="alternativeText"
+            />
+          </div>
+          <div class="field">
+            <label for="password">Contraseña <span aria-hidden="true" class="mandatory">*</span></label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              minlength="8"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div class="field">
+            <label for="phone">Teléfono <span aria-hidden="true" class="mandatory">*</span></label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              pattern="[0-9]{3}-[0-9]{3}-[0-9]{3}"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div class="field">
+            <label for="startDate">Fecha de nacimiento</label>
+            <input id="startDate" name="startDate" type="date" placeholder="dd/mm/aaaa" min="1900-01-01" required />
+          </div>
+          <div class="field">
+            <label for="experience">País</label>
+            <select id="experience" name="experience">
+              <option value="" selected>Selecciona</option>
+              <option value="spain">España</option>
+              <option value="france">Francia</option>
+              <option value="italy">Italy</option>
+              <option value="portugal">Portugal</option>
+            </select>
+          </div>
+          <fieldset class="options">
+            <legend>Preferencia de contacto</legend>
+            <label><input type="radio" name="contact" value="phone" checked/>
+              Teléfono
+            </label>
+            <label><input type="radio" name="contact" value="email" />
+              Email
+            </label>
+          </fieldset>
+          <fieldset class="options">
+             <label><input type="checkbox" name="terms" id="terms" required>Acepto los términos</label>
+          </fieldset>
+          <div class="field">
+            <label for="textarea">Comentarios opcionales</label>
+            <textarea
+            name="textarea"
+            id="textarea"
+            placeholder="Deje su comentario aquí: "
+            maxlength="750"
+            ></textarea>
+          </div>
+          <button type="submit">Crear</div>
+        </form>
     </main>
   </body>
 </html>
