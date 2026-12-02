@@ -15,7 +15,7 @@ Maqueta únicamente con HTML la estructura de un artículo periodístico.
 ## Debes pensar
 
 - cuándo usar `article`, `section`, `aside`, `figure`, `figcaption`, `time`, `blockquote`;
-- qué información debe estar dentro del `article` y qué puede ser complementaria;
+- qué información debe estar dentro del `article` y cuál puede ser complementaria;
 - cómo hacer que la fecha tenga valor legible por máquina.
 
 ## Criterios de aceptación
